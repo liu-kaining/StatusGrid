@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:sg="urn:statusgrid:v1" sg:schemaVersion="1.0" sg:snapshotId="ad0ac127-06a8-45c0-88b5-be49036fd38d" sg:dataMode="live"><channel><title>StatusGrid: DeepSeek</title><link>/</link><description>StatusGrid lifecycle milestones</description><lastBuildDate>Sat, 05 Dec 2026 21:36:21 GMT</lastBuildDate><item><guid isPermaLink="false">deepseek:7341763777072:episode:1:triggered</guid><title>DeepSeek: 搜索服务异常（Search Service Error） (triggered)</title><link>https://status.deepseek.com/incidents/7341763777072</link><pubDate>Fri, 04 Dec 2026 23:11:23 GMT</pubDate><description>正在排查问题，以定位原因。
+
+The issue is being investigated to identify the cause.</description></item></channel></rss>
