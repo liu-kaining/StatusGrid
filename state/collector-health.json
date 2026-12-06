@@ -1,0 +1,225 @@
+{
+  "schemaVersion": "1.0",
+  "providers": {
+    "cloudflare": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-06T17:31:06.991Z",
+      "lastSuccessAt": "2026-12-06T17:31:06.991Z",
+      "sourceUpdatedAt": "2026-12-06T17:01:21.663Z",
+      "durationMs": 287.951959,
+      "consecutiveFailures": 0
+    },
+    "github": {
+      "outcome": "partial",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-06T17:31:06.859Z",
+      "lastSuccessAt": "2026-12-06T17:31:06.859Z",
+      "sourceUpdatedAt": "2026-12-06T15:50:49.301Z",
+      "durationMs": 146.017742,
+      "consecutiveFailures": 0
+    },
+    "claude": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-06T17:31:07.175Z",
+      "lastSuccessAt": "2026-12-06T17:31:07.175Z",
+      "sourceUpdatedAt": "2026-12-06T15:51:15.414Z",
+      "durationMs": 461.03771400000005,
+      "consecutiveFailures": 0
+    },
+    "openai": {
+      "outcome": "failure",
+      "freshness": "stale",
+      "reason": "coverage_incomplete",
+      "message": "incident.io incident component coverage missing/duplicated",
+      "lastCheckedAt": "2026-12-06T17:31:10.485Z",
+      "lastSuccessAt": "2026-12-04T19:06:38.206Z",
+      "sourceUpdatedAt": null,
+      "durationMs": 3770.523784000001,
+      "consecutiveFailures": 557
+    },
+    "moonshot": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-06T17:31:07.935Z",
+      "lastSuccessAt": "2026-12-06T17:31:07.935Z",
+      "sourceUpdatedAt": "2026-12-06T15:51:22.506Z",
+      "durationMs": 1219.8150960000003,
+      "consecutiveFailures": 0
+    },
+    "deepseek": {
+      "outcome": "partial",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-06T17:31:08.128Z",
+      "lastSuccessAt": "2026-12-06T17:31:08.128Z",
+      "sourceUpdatedAt": "2026-12-06T17:31:00.170Z",
+      "durationMs": 1411.7581030000001,
+      "consecutiveFailures": 0
+    },
+    "minimax": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-06T17:31:09.117Z",
+      "lastSuccessAt": "2026-12-06T17:31:09.117Z",
+      "sourceUpdatedAt": "2026-12-06T17:31:09.145Z",
+      "durationMs": 2258.1316909999996,
+      "consecutiveFailures": 0
+    },
+    "streamlake": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-06T17:31:08.793Z",
+      "lastSuccessAt": "2026-12-06T17:31:08.793Z",
+      "sourceUpdatedAt": "2026-12-06T17:31:08.767Z",
+      "durationMs": 1802.1170929999998,
+      "consecutiveFailures": 0
+    },
+    "xai": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-06T17:31:08.018Z",
+      "lastSuccessAt": "2026-12-06T17:31:08.018Z",
+      "sourceUpdatedAt": "2026-12-06T17:31:06.606Z",
+      "durationMs": 843.0914210000001,
+      "consecutiveFailures": 0
+    },
+    "devin": {
+      "outcome": "partial",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-06T17:31:08.363Z",
+      "lastSuccessAt": "2026-12-06T17:31:08.363Z",
+      "sourceUpdatedAt": "2026-12-06T15:51:19.603Z",
+      "durationMs": 427.5723800000005,
+      "consecutiveFailures": 0
+    },
+    "opencode": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-06T17:31:08.152Z",
+      "lastSuccessAt": "2026-12-06T17:31:08.152Z",
+      "sourceUpdatedAt": "2026-12-06T17:30:33.660Z",
+      "durationMs": 134.14535799999976,
+      "consecutiveFailures": 0
+    },
+    "factory": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-06T17:31:08.689Z",
+      "lastSuccessAt": "2026-12-06T17:31:08.689Z",
+      "sourceUpdatedAt": "2026-12-06T15:51:15.079Z",
+      "durationMs": 560.8610479999998,
+      "consecutiveFailures": 0
+    },
+    "zed": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-06T17:31:08.430Z",
+      "lastSuccessAt": "2026-12-06T17:31:08.430Z",
+      "sourceUpdatedAt": null,
+      "durationMs": 277.7294789999996,
+      "consecutiveFailures": 0
+    },
+    "gcp": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-06T17:31:08.575Z",
+      "lastSuccessAt": "2026-12-06T17:31:08.575Z",
+      "sourceUpdatedAt": null,
+      "durationMs": 212.36293099999966,
+      "consecutiveFailures": 0
+    },
+    "apple-cn": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-06T17:31:08.571Z",
+      "lastSuccessAt": "2026-12-06T17:31:08.571Z",
+      "sourceUpdatedAt": null,
+      "durationMs": 141.55391899999995,
+      "consecutiveFailures": 0
+    },
+    "azure": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-06T17:31:12.462Z",
+      "lastSuccessAt": "2026-12-06T17:31:12.462Z",
+      "sourceUpdatedAt": null,
+      "durationMs": 3890.589361999999,
+      "consecutiveFailures": 0
+    },
+    "aws-cn": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-06T17:31:14.331Z",
+      "lastSuccessAt": "2026-12-06T17:31:14.331Z",
+      "sourceUpdatedAt": null,
+      "durationMs": 5755.127549,
+      "consecutiveFailures": 0
+    },
+    "tencent-cloud": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-06T17:31:15.212Z",
+      "lastSuccessAt": "2026-12-06T17:31:15.212Z",
+      "sourceUpdatedAt": null,
+      "durationMs": 6522.989027999999,
+      "consecutiveFailures": 0
+    },
+    "aliyun": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-06T17:31:20.683Z",
+      "lastSuccessAt": "2026-12-06T17:31:20.683Z",
+      "sourceUpdatedAt": null,
+      "durationMs": 11890.165422999999,
+      "consecutiveFailures": 0
+    },
+    "baidu-cloud": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-06T17:31:22.566Z",
+      "lastSuccessAt": "2026-12-06T17:31:22.566Z",
+      "sourceUpdatedAt": null,
+      "durationMs": 13448.933638000002,
+      "consecutiveFailures": 0
+    }
+  }
+}

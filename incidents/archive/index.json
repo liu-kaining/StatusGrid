@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "1.0",
+  "revision": "1a0c0b46b276e7c95d6ac3d1",
+  "generatedAt": "2026-12-06T17:31:22.566Z",
+  "months": [
+    {
+      "month": "2026-01",
+      "revision": "6128c5cb7632cb9aab9fab2b",
+      "path": "incidents/archive/2026-01.json",
+      "incidentCount": 3,
+      "minStartedAt": "2026-01-26T02:36:05.582Z",
+      "maxResolvedAt": "2026-01-30T11:05:25.233Z",
+      "updatedAt": "2026-12-06T17:31:22.566Z"
+    },
+    {
+      "month": "2026-02",
+      "revision": "7525a8c6c5c6e58ddff638e9",
+      "path": "incidents/archive/2026-02.json",
+      "incidentCount": 6,
+      "minStartedAt": "2026-02-02T21:04:12.839Z",
+      "maxResolvedAt": "2026-02-27T14:35:00.000Z",
+      "updatedAt": "2026-12-06T17:31:22.566Z"
+    },
+    {
+      "month": "2026-03",
+      "revision": "c672b3cc00357827d5eb5511",
+      "path": "incidents/archive/2026-03.json",
+      "incidentCount": 3,
+      "minStartedAt": "2026-03-04T15:46:33.888Z",
+      "maxResolvedAt": "2026-03-20T16:14:46.000Z",
+      "updatedAt": "2026-12-06T17:31:22.566Z"
+    },
+    {
+      "month": "2026-04",
+      "revision": "15838dedcc7a0454d4b33b56",
+      "path": "incidents/archive/2026-04.json",
+      "incidentCount": 12,
+      "minStartedAt": "2026-04-08T01:55:00.000Z",
+      "maxResolvedAt": "2026-04-29T00:37:28.360Z",
+      "updatedAt": "2026-12-06T17:31:22.566Z"
+    },
+    {
+      "month": "2026-05",
+      "revision": "f00803afa631ded471e36c85",
+      "path": "incidents/archive/2026-05.json",
+      "incidentCount": 7,
+      "minStartedAt": "2026-05-07T08:35:47.792Z",
+      "maxResolvedAt": "2026-05-29T09:49:19.259Z",
+      "updatedAt": "2026-12-06T17:31:22.566Z"
+    },
+    {
+      "month": "2026-06",
+      "revision": "5d8cb87e55697884b75a2808",
+      "path": "incidents/archive/2026-06.json",
+      "incidentCount": 3,
+      "minStartedAt": "2026-06-05T07:00:00.000Z",
+      "maxResolvedAt": "2026-07-01T01:36:01.751Z",
+      "updatedAt": "2026-12-06T17:31:22.566Z"
+    },
+    {
+      "month": "2026-07",
+      "revision": "255bd4d509f182d839de1144",
+      "path": "incidents/archive/2026-07.json",
+      "incidentCount": 8,
+      "minStartedAt": "2026-07-08T14:59:16.931Z",
+      "maxResolvedAt": "2026-07-26T07:00:00.000Z",
+      "updatedAt": "2026-12-06T17:31:22.566Z"
+    },
+    {
+      "month": "2026-08",
+      "revision": "5fa1226e56a5f0e7b80ff96f",
+      "path": "incidents/archive/2026-08.json",
+      "incidentCount": 14,
+      "minStartedAt": "2026-08-01T00:43:14.730Z",
+      "maxResolvedAt": "2026-08-31T20:36:00.297Z",
+      "updatedAt": "2026-12-06T17:31:22.566Z"
+    },
+    {
+      "month": "2026-09",
+      "revision": "bb36a97931f730011ec07a69",
+      "path": "incidents/archive/2026-09.json",
+      "incidentCount": 18,
+      "minStartedAt": "2026-09-01T14:42:00.000Z",
+      "maxResolvedAt": "2026-09-29T16:27:21.369Z",
+      "updatedAt": "2026-12-06T17:31:22.566Z"
+    },
+    {
+      "month": "2026-10",
+      "revision": "2dca5b7c0bb83a6616c17da9",
+      "path": "incidents/archive/2026-10.json",
+      "incidentCount": 82,
+      "minStartedAt": "2026-10-01T00:02:00.000Z",
+      "maxResolvedAt": "2026-10-31T07:36:49.879Z",
+      "updatedAt": "2026-12-06T17:31:22.566Z"
+    },
+    {
+      "month": "2026-11",
+      "revision": "c8123c7039dec9e4b136f107",
+      "path": "incidents/archive/2026-11.json",
+      "incidentCount": 796,
+      "minStartedAt": "2026-11-01T04:58:48.255Z",
+      "maxResolvedAt": "2026-12-04T23:02:15.340Z",
+      "updatedAt": "2026-12-06T17:31:22.566Z"
+    },
+    {
+      "month": "2026-12",
+      "revision": "143739acd46bbea577662987",
+      "path": "incidents/archive/2026-12.json",
+      "incidentCount": 523,
+      "minStartedAt": "2026-12-01T00:00:00.000Z",
+      "maxResolvedAt": "2026-12-06T17:01:33.328Z",
+      "updatedAt": "2026-12-06T17:31:22.566Z"
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "1.0",
+  "provider": {
+    "providerId": "deepseek",
+    "officialStatusUrl": "https://status.deepseek.com/",
+    "result": {
+      "providerId": "deepseek",
+      "reportedStatus": "operational",
+      "components": [
+        {
+          "id": "deepseek:01KY4MVS8BM3F9JSYWACGQVG7A",
+          "upstreamId": "01KY4MVS8BM3F9JSYWACGQVG7A",
+          "groupId": null,
+          "name": "DeepSeek V4 Pro API服务(API Service)",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        },
+        {
+          "id": "deepseek:01KY4MVS8BSBSVW6053QJ37RJE",
+          "upstreamId": "01KY4MVS8BSBSVW6053QJ37RJE",
+          "groupId": null,
+          "name": "DeepSeek V4.1 Flash API服务(API Service)",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        },
+        {
+          "id": "deepseek:01KY4ND2PNYT9FY5W4ZH80VGJ4",
+          "upstreamId": "01KY4ND2PNYT9FY5W4ZH80VGJ4",
+          "groupId": "deepseek:01KY4ND2MQAQKEAGJKTNGREKBR",
+          "name": "对话服务(Chatservice)",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        },
+        {
+          "id": "deepseek:01KY4ND2PNNFFY6QKV67WFJW8N",
+          "upstreamId": "01KY4ND2PNNFFY6QKV67WFJW8N",
+          "groupId": "deepseek:01KY4ND2MQAQKEAGJKTNGREKBR",
+          "name": "上传文件服务(File Upload Service)",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        },
+        {
+          "id": "deepseek:01KY4ND2PN6EFSJ4RDYDJYPMNK",
+          "upstreamId": "01KY4ND2PN6EFSJ4RDYDJYPMNK",
+          "groupId": "deepseek:01KY4ND2MQAQKEAGJKTNGREKBR",
+          "name": "搜索服务(Search Service)",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        },
+        {
+          "id": "deepseek:01M5CB9TP3WGM9TV3DM31CFXAR",
+          "upstreamId": "01M5CB9TP3WGM9TV3DM31CFXAR",
+          "groupId": null,
+          "name": "搜索API服务(Search API Service)",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        },
+        {
+          "id": "deepseek:01M5CB9TP3H6168N3WJ5AG5S4F",
+          "upstreamId": "01M5CB9TP3H6168N3WJ5AG5S4F",
+          "groupId": null,
+          "name": "抓取API服务(Fetch API Service)",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        }
+      ],
+      "incidents": [],
+      "sourceUpdatedAt": "2026-12-06T17:31:00.170Z",
+      "coverage": {
+        "basis": "official_public",
+        "regions": [],
+        "componentScope": "full",
+        "currentState": "complete",
+        "history": "none",
+        "observedSince": "2026-11-26T16:44:28.746Z",
+        "nativeHistoryEarliestAt": null,
+        "limitation": "Native history covers only the supplied calendar/list window; feeds do not establish incident start times"
+      },
+      "evidence": {
+        "requiredChecks": [
+          {
+            "name": "ssr_components",
+            "passed": true,
+            "checkedAt": "2026-12-06T17:31:06.716Z"
+          },
+          {
+            "name": "ssr_active_changes",
+            "passed": true,
+            "checkedAt": "2026-12-06T17:31:06.716Z"
+          }
+        ],
+        "historyCompleteThrough": null,
+        "historyError": "invalid_payload",
+        "currentIncidentIds": [],
+        "warnings": [
+          "Atom feed supplied 21 entries; history from source-native calendar/list only"
+        ]
+      }
+    },
+    "lastTrustedResult": {
+      "providerId": "deepseek",
+      "reportedStatus": "operational",
+      "components": [
+        {
+          "id": "deepseek:01KY4MVS8BM3F9JSYWACGQVG7A",
+          "upstreamId": "01KY4MVS8BM3F9JSYWACGQVG7A",
+          "groupId": null,
+          "name": "DeepSeek V4 Pro API服务(API Service)",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        },
+        {
+          "id": "deepseek:01KY4MVS8BSBSVW6053QJ37RJE",
+          "upstreamId": "01KY4MVS8BSBSVW6053QJ37RJE",
+          "groupId": null,
+          "name": "DeepSeek V4.1 Flash API服务(API Service)",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        },
+        {
+          "id": "deepseek:01KY4ND2PNYT9FY5W4ZH80VGJ4",
+          "upstreamId": "01KY4ND2PNYT9FY5W4ZH80VGJ4",
+          "groupId": "deepseek:01KY4ND2MQAQKEAGJKTNGREKBR",
+          "name": "对话服务(Chatservice)",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        },
+        {
+          "id": "deepseek:01KY4ND2PNNFFY6QKV67WFJW8N",
+          "upstreamId": "01KY4ND2PNNFFY6QKV67WFJW8N",
+          "groupId": "deepseek:01KY4ND2MQAQKEAGJKTNGREKBR",
+          "name": "上传文件服务(File Upload Service)",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        },
+        {
+          "id": "deepseek:01KY4ND2PN6EFSJ4RDYDJYPMNK",
+          "upstreamId": "01KY4ND2PN6EFSJ4RDYDJYPMNK",
+          "groupId": "deepseek:01KY4ND2MQAQKEAGJKTNGREKBR",
+          "name": "搜索服务(Search Service)",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        },
+        {
+          "id": "deepseek:01M5CB9TP3WGM9TV3DM31CFXAR",
+          "upstreamId": "01M5CB9TP3WGM9TV3DM31CFXAR",
+          "groupId": null,
+          "name": "搜索API服务(Search API Service)",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        },
+        {
+          "id": "deepseek:01M5CB9TP3H6168N3WJ5AG5S4F",
+          "upstreamId": "01M5CB9TP3H6168N3WJ5AG5S4F",
+          "groupId": null,
+          "name": "抓取API服务(Fetch API Service)",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        }
+      ],
+      "incidents": [],
+      "sourceUpdatedAt": "2026-12-06T17:31:00.170Z",
+      "coverage": {
+        "basis": "official_public",
+        "regions": [],
+        "componentScope": "full",
+        "currentState": "complete",
+        "history": "none",
+        "observedSince": "2026-11-26T16:44:28.746Z",
+        "nativeHistoryEarliestAt": null,
+        "limitation": "Native history covers only the supplied calendar/list window; feeds do not establish incident start times"
+      },
+      "evidence": {
+        "requiredChecks": [
+          {
+            "name": "ssr_components",
+            "passed": true,
+            "checkedAt": "2026-12-06T17:31:06.716Z"
+          },
+          {
+            "name": "ssr_active_changes",
+            "passed": true,
+            "checkedAt": "2026-12-06T17:31:06.716Z"
+          }
+        ],
+        "historyCompleteThrough": null,
+        "historyError": "invalid_payload",
+        "currentIncidentIds": [],
+        "warnings": [
+          "Atom feed supplied 21 entries; history from source-native calendar/list only"
+        ]
+      }
+    },
+    "collection": {
+      "outcome": "partial",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-06T17:31:08.128Z",
+      "lastSuccessAt": "2026-12-06T17:31:08.128Z",
+      "sourceUpdatedAt": "2026-12-06T17:31:00.170Z",
+      "durationMs": 1411.7581030000001,
+      "consecutiveFailures": 0
+    }
+  }
+}
