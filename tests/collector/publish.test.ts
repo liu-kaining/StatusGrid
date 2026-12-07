@@ -143,6 +143,21 @@ describe('validated release assembly', () => {
 });
 
 describe('snapshot branches use captured-SHA compare and swap', () => {
+  it('gives repeated publications of identical state different durable Pages commit identities', async () => {
+    const { repo, directory } = await repository();
+    const { shell, state, site } = await setup();
+    await prepareRelease(shell, state, site, options);
+    const data = await readBranch(repo, 'data', join(directory, 'data'));
+    const pages = await readBranch(repo, 'gh-pages', join(directory, 'pages'));
+    const first = await publishRelease({ repository: repo, stateDir: state, siteDir: site, data, pages, ...options });
+    const nextData = await readBranch(repo, 'data', join(directory, 'next-data'));
+    const nextPages = await readBranch(repo, 'gh-pages', join(directory, 'next-pages'));
+    const second = await publishRelease({ repository: repo, stateDir: state, siteDir: site, data: nextData, pages: nextPages, ...options });
+    expect(first).toMatch(/^[0-9a-f]{40}$/);
+    expect(second).toMatch(/^[0-9a-f]{40}$/);
+    expect(second).not.toBe(first);
+    expect((await readBranch(repo, 'gh-pages', join(directory, 'published-pages'))).sha).toBe(second);
+  });
   it('initializes absent branches, updates snapshots and refuses unknown changes', async () => {
     const { repo, directory } = await repository();
     const source = join(directory, 'snapshot');
@@ -295,6 +310,7 @@ describe('workflow entrypoints stage before remote writes', () => {
         return { kind: 'valid', run: collection, state, hasProviderFailures: true };
       } });
     expect(recent.status).toBe('published');
+    expect(recent.pagesSha).toMatch(/^[0-9a-f]{40}$/);
     const first = await readBranch(repo, 'data', join(directory, 'first'));
     expect((await loadState(first.directory)).latest?.snapshotId).toBe(time(2));
     const next = await runWorkflowRelease({ ...shared, workDir: join(directory, 'next'), now: time(5),

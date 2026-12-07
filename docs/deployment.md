@@ -6,7 +6,7 @@
 
 1. 将通过本地检查的源码放在拥有管理权限的 GitHub 仓库 `main`，保留 lockfile、注册表、`.github/workflows/*.yml`、`workers/scheduler` 和 `public/CNAME`。不要推送 `.statusgrid`、`dist`、生成 API／Feed、浏览器抓包或 fixture 发布目录。Fork 仓库需先启用 Actions。
 2. Settings → Actions → General 允许本仓库所用官方 Actions。工作流默认只读，需要写入的 job 显式申请 `contents: write`、`pages: write`、`id-token: write`。组织策略必须允许这些授权，以及自动创建／更新 `data`、`gh-pages`；二者使用受 lease 保护的快照提交，分支保护规则若拒绝此类写入，发布会停止。不要放宽 `main` 的审查保护来绕过数据分支权限。
-3. Settings → Pages → Build and deployment 的 Source 选择 **GitHub Actions**。确认 `github-pages` Environment 的分支／审批限制允许 `main` 的发布 job。这里使用官方 upload-pages-artifact 和 deploy-pages，不能只推送 gh-pages 就假定完成部署。
+3. Settings → Pages → Build and deployment 的 Source 选择 **GitHub Actions**。确认 `github-pages` Environment 的分支／审批限制允许 `main` 的发布 job。这里使用官方 upload-pages-artifact 上传，再由 `scripts/deploy-pages.ts` 调用 GitHub Pages API 部署，不能只推送 gh-pages 就假定完成部署。
 4. 公开来源采集不需要云账号密钥。采集／发布使用 Actions 自带的 `GITHUB_TOKEN`；Cloudflare 调度使用下文单独创建的 GitHub 令牌，二者不同。生产日志不应加入 Cookie、token 或完整请求头。首次运行前检查外网可达和 Playwright Linux 依赖安装。
 
 首次流程成功后，`data` 和 `gh-pages` 由代码在缺失时自动创建，无需手工塞入空 JSON。已存在的非生成或损坏目录会被拒绝，不能按首次启动清空。
@@ -19,6 +19,10 @@
 4. 查看发布 job 的部署 URL、验证步骤和 summary，再检查 `/api/v1/manifest.json` 的 `dataMode=live`、快照 ID、生成时间及 UI。看到空态页面表示前端已部署，真实采集完成后才有服务状态。
 
 工作流的发布入口和校验地址固定为 `https://grid.thetamind.ai/`，不直接使用 deploy-pages 可能返回的 HTTP 地址。发布校验为每次尝试附加唯一查询参数，并发送禁止复用缓存的请求头；仍要求 manifest 和 summary 严格匹配本轮发布收据。边缘传播最多等待 120 秒，超时会中止请求并失败，日志保留预期／实际快照 ID、URL 和缓存响应信息。该校验不清理 CDN，也不改变访客的缓存规则；不能把其他轮次的快照当作本轮成功。
+
+上传与部署直接传递 `artifact_id`，不再按名称列举 Artifact。GitHub 已有“上传成功但紧接着列举为空”的间歇报告（[deploy-pages #451](https://github.com/actions/deploy-pages/issues/451)、[#458](https://github.com/actions/deploy-pages/issues/458)），单纯延长每轮采集周期并不能消除同一任务内的可见性延迟。Artifact 名称包含 run ID 和 attempt，避免重跑混用产物。
+
+`pages_build_version` 使用本轮刚写入的 `gh-pages` 提交 SHA；每次发布都有独立提交，retry 即使复用同一快照也有新版本，前端源码 SHA 仍由发布收据单独记录。这是对重复版本标识的防护，不代表已经证实重复 SHA 是此前所有快照停滞的原因。脚本只创建一次部署；状态查询遇到 404、429 或 5xx 会在最多 10 分钟内等待，终态失败立即停止，超时或任务取消会尽力取消尚未结束的部署。创建请求失败不盲目重发，以免响应丢失后重复部署。诊断日志记录 Artifact ID、版本号、部署 ID、状态和 GitHub request ID，不输出令牌。
 
 若 `configure-pages` 提示 `Get Pages site failed / Not Found`，检查 Pages 的 Source、管理员权限和组织策略。修正设置不会自动重跑失败任务，需手动再运行 Frontend release。只有测试或文档变化时，push 发布会因前端指纹未变而跳过；手动运行可用于初始化或恢复。
 
@@ -118,6 +122,8 @@ Worker 对失败请求抛出错误，HTTP 请求最长等待 20 秒；代码每�
 两个 Git 分支与 Pages 不是事务。若 data 已成功，后续 gh-pages CAS、上传、部署或可见性检查失败，该轮状态和通知账本仍可能已耐久保存。修复权限／分支冲突／平台错误后，在 sync 工作流手动选择 `mode=retry`。
 
 retry 重新读取最新 data 和已校验 gh-pages 壳，不调用上游、不推进事件、不重复 triggered／escalated／resolved 里程碑。它可能因分支更新或壳损坏而停止；没有壳先执行 frontend。不要为了重发同一状态再次运行 sync，也不要用删除 data 的方式“修复”部署。
+
+Summary 的 `snapshots persisted` 仅代表持久分支已保存；必须等 Pages 部署及线上 manifest／summary 验证通过，才能确认网站更新。排障时分别查看上传、Pages API 部署和线上验证三个步骤；`No artifacts named github-pages` 属于旧部署动作的查找错误，`snapshot does not match release` 表示网站提供的版本与收据不同，两者不能混为同一根因。
 
 前端任务发布前比较 main 的前端输入指纹：文档提交不使有效壳过期，更新前端输入则放弃旧任务。发布收据同时保留源码 SHA 和输入指纹。故障恢复／备份还原细节见 [运行手册](runbook.md)，线上还原应经过分支审查和 CAS 检查。
 

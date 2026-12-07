@@ -20,7 +20,7 @@ export interface WorkflowOptions extends ReleaseOptions {
   collect?: (stateDir: string, interval: 5) => ReturnType<typeof runPersistentCollection>;
 }
 export interface WorkflowResult {
-  status: 'published' | 'skipped' | 'backed-up'; reason?: string; siteDir?: string; backupPath?: string;
+  status: 'published' | 'skipped' | 'backed-up'; reason?: string; siteDir?: string; backupPath?: string; pagesSha?: string;
 }
 async function collectStaged(stateDir: string, intervalMinutes: 5) {
   const browser = createBrowserPool({
@@ -87,8 +87,8 @@ export async function runWorkflowRelease(options: WorkflowOptions): Promise<Work
   });
   // Main can advance during staging. Only frontend content changes make this shell obsolete.
   if (await obsolete()) return { status: 'skipped', reason: 'Frontend inputs changed during release staging' };
-  await publishRelease({ ...releaseOptions, stateDir: data.directory, siteDir, data, pages });
-  return { status: 'published', siteDir };
+  const pagesSha = await publishRelease({ ...releaseOptions, stateDir: data.directory, siteDir, data, pages });
+  return { status: 'published', siteDir, pagesSha };
 }
 
 async function output(values: Record<string, string>) {
@@ -131,10 +131,10 @@ export async function main(argv: string[]): Promise<void> {
   });
   await output({
     status: result.status, publish: String(result.status === 'published'),
-    site: result.siteDir ?? '', backup: result.backupPath ?? '',
+    site: result.siteDir ?? '', backup: result.backupPath ?? '', 'pages-sha': result.pagesSha ?? '',
   });
   if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY,
-    `StatusGrid: ${result.status}${result.reason ? ` — ${result.reason}` : ''}.\n`);
+    `StatusGrid: ${result.status === 'published' ? 'snapshots persisted; Pages deployment and live verification still required' : result.status}${result.reason ? ` — ${result.reason}` : ''}.\n`);
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   main(process.argv.slice(2)).catch((error: unknown) => {
