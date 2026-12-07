@@ -1,0 +1,43 @@
+docs/deployment.md
+  s_467d2a97bc3a2c::t_603dfbd640126e 9,23-26,126
+  s_467d2a97bc3a2c::t_1288b15a37fb47 127
+scripts/workflow-release.ts
+  s_467d2a97bc3a2c::t_af3b7c9dc8cff5 23,90-91,134,137
+tests/collector/deploy-pages.test.ts
+  s_467d2a97bc3a2c::t_1fd72e9201ba81 2-6,105,131-162
+  s_467d2a97bc3a2c::t_f05073a46cbd05 111-124
+  s_467d2a97bc3a2c::t_2a8b2b9d9b762b 1,7-104,106-110,125-130,163-164
+tests/collector/publish.test.ts
+  s_467d2a97bc3a2c::t_1fd72e9201ba81 146-160,313
+.github/workflows/pages.yml
+  s_467d2a97bc3a2c::t_af3b7c9dc8cff5 51,55,61-65
+scripts/deploy-pages.ts
+  s_467d2a97bc3a2c::t_7fbc4abf9891c6 46-48,50
+  s_467d2a97bc3a2c::t_af3b7c9dc8cff5 1-45,49,51-115
+scripts/publish-release.ts
+  s_467d2a97bc3a2c::t_af3b7c9dc8cff5 3,10,17-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f263e6a2cf40352471b1de9ca343a38a186a5b28",
+  "prompts": {},
+  "sessions": {
+    "s_467d2a97bc3a2c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f00-3565-7071-b31e-98b53327a0b0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "kaining.lkn <kaining.lkn@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1fd72e9201ba81": 12,
+    "t_2a8b2b9d9b762b": 11,
+    "t_603dfbd640126e": 12,
+    "t_7fbc4abf9891c6": 12,
+    "t_af3b7c9dc8cff5": 11,
+    "t_f05073a46cbd05": 12
+  }
+}
