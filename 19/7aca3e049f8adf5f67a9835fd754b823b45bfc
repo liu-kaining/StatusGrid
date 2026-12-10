@@ -1,0 +1,30 @@
+docs/runbook.md
+  s_467d2a97bc3a2c::t_7c2d9cb6a73aca 19
+scripts/update-snapshot.ts
+  s_467d2a97bc3a2c::t_7c2d9cb6a73aca 1,24-25
+tests/collector/snapshot-read.test.ts
+  s_467d2a97bc3a2c::t_7a5eb399cbcdb0 1-8,11-12,14-74
+  s_467d2a97bc3a2c::t_897ebcac3d8274 9,13
+  s_467d2a97bc3a2c::t_7c2d9cb6a73aca 10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "197aca3e049f8adf5f67a9835fd754b823b45bfc",
+  "prompts": {},
+  "sessions": {
+    "s_467d2a97bc3a2c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f00-3565-7071-b31e-98b53327a0b0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "kaining.lkn <kaining.lkn@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7a5eb399cbcdb0": 16,
+    "t_7c2d9cb6a73aca": 16,
+    "t_897ebcac3d8274": 16
+  }
+}
