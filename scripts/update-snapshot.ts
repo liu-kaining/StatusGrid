@@ -1,4 +1,4 @@
-import { mkdtemp, mkdir, rm, writeFile } from 'node:fs/promises';
+import { mkdtemp, mkdir, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { inventory } from '../src/collector/storage/directory.js';
@@ -21,10 +21,8 @@ export async function readBranch(repository: string, branch: string, directory: 
   const temporary = await mkdtemp(join(tmpdir(), 'statusgrid-read-'));
   try {
     const archive = join(temporary, 'branch.tar');
-    const { stdout } = await execute('git', ['-C', repository, 'archive', '--format=tar', sha], {
-      encoding: 'buffer', maxBuffer: 128 * 1024 * 1024,
-    });
-    await writeFile(archive, stdout);
+    // Write the archive directly to disk: snapshot growth must not exhaust execFile's stdout buffer.
+    await execute('git', ['-C', repository, 'archive', '--format=tar', `--output=${archive}`, sha]);
     await execute('tar', ['-xf', archive, '-C', directory]);
     await inventory(directory); // Reject symlinks before a caller can copy them.
   } finally { await rm(temporary, { recursive: true, force: true }); }
