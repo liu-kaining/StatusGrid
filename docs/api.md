@@ -25,7 +25,9 @@
 
 ## 一致读取
 
-先获取 manifest，核对 `schemaVersion`／`dataMode`，沿 `paths.summary` 读取，要求每个热响应的 `snapshotId` 等于 manifest。详情、健康、搜索和近期事件都使用同一 manifest 中的路径，不将固定兼容别名混入一致视图。
+参见[数据流图](diagrams/data-flow.svg)和[可运行的只读示例](runbook.md#线上只读检查)。先获取 manifest，核对 `schemaVersion`／`dataMode`，再沿 `paths.summary` 读取摘要。每个热响应的 `snapshotId`、`generatedAt`、`intervalMinutes` 和 `dataMode` 都应与 manifest 一致。详情、健康、搜索和近期事件都使用同一 manifest 中的路径，不将固定兼容别名混入一致视图。
+
+网页首次打开、前台每 60 秒及重新回到前台时，都会尝试读取 manifest 和版本化摘要。浏览器对 manifest 使用 `cache: 'no-cache'` 请求重新验证，对版本化文件使用默认缓存。相同快照仍可能产生请求。快照变化后页面加载对应搜索索引，详情与历史按需加载。一次页面访问可能对应多次 API 请求。
 
 需要历史时读取 `paths.archiveIndex`，要求其 `revision` 等于 `archiveIndexRevision`；然后沿 `months[].path` 读取并核对月／revision。冷文件没有 snapshotId，按内容 revision 绑定。月份按事件开始的 UTC 月份归档；迟到恢复／复盘可产生旧月的新 revision，跨月活跃事件不能只读当前月。近期文件与归档需按生命周期 `id` 去重，并排除 `supersededBy` 已替代记录。
 

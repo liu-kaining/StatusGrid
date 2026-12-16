@@ -2,6 +2,31 @@
 
 安装和首次真实采集见 [README](../README.md)，线上入口及权限见 [部署手册](deployment.md)。所有示例从仓库根目录执行；`.statusgrid/state` 是内部生成根，`public` 是导出目标，二者不可重叠。报告也不能放进这两个目标内部。
 
+## 线上只读检查
+
+安装依赖后，在仓库根目录运行以下命令。它调用[网页使用的数据客户端](../src/web/data/client.ts)，只读线上 manifest 和其引用的版本化摘要，检查两者的格式、版本和厂商索引。无需触发采集或重新发布。
+
+```sh
+node --import tsx --input-type=module -e '
+import { createDataClient } from "./src/web/data/client.ts";
+const client = createDataClient({ baseUrl: "https://grid.thetamind.ai" });
+const s = await client.loadSnapshot(AbortSignal.timeout(20000));
+if (s.dataMode !== "live") throw Error("Expected live data");
+const ageMinutes = Math.floor((Date.now() - Date.parse(s.generatedAt)) / 60000);
+console.log({ snapshotId: s.snapshotId, generatedAt: s.generatedAt, ageMinutes,
+  intervalMinutes: s.intervalMinutes, providers: s.providers.length });
+'
+```
+
+成功说明此处能读到一组相互匹配的线上数据。要判断是否已发布目标轮次，还要将输出的 `snapshotId` 与[当次发布记录](deployment.md#发布核对表)对照。快照年龄按本机时钟计算，排查前先确认时钟准确。
+
+| 观测结果 | 优先检查 |
+| --- | --- |
+| 连续多轮 `generatedAt` 不推进，年龄达到 10 分钟 | 查看 Worker 的计划时间、GitHub 是否接受触发、Actions 队列和最近一次成功的线上验证。达到 15 分钟时页面提示过期 |
+| `data` 已更新，`gh-pages` 仍是旧收据 | 检查第二次分支写入是否被 lease 拒绝。核对远端变化，保留已成功的状态 |
+| 收据已更新，线上仍旧 | 分别查上传 ID、部署终态及线上验证的实际 ID。确认没有更新的发布后，再按[恢复步骤](deployment.md#data-成功而-pages-失败)决定是否 `retry` |
+| 快照持续更新，只有某个厂商异常 | 沿 manifest 的 `paths.health` 查看该来源的采集结果，必要时运行只读诊断 |
+
 ## 数据位置与保留策略
 
 线上不使用独立数据库。`main` 保存源码；`data` 分支保存完整采集状态，是下次采集与重试的输入；`gh-pages` 保存前端、公开 JSON／Feed 和发布收据，由 Actions 上传并部署。Runner 临时目录只处理当次任务，销毁后不会丢失已经写入分支的数据。本地状态与线上分支相互独立，`.statusgrid` 不提交。

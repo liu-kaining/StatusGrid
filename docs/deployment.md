@@ -1,6 +1,6 @@
 # Cloudflare 定时采集与 GitHub Pages 部署
 
-本站部署在 `https://grid.thetamind.ai/`，源码默认分支为 `main`。本文说明部署顺序、自动更新和故障恢复；本地运行及数据布局见 [运行手册](runbook.md)。
+本站部署在 [grid.thetamind.ai](https://grid.thetamind.ai/)，源码默认分支为 `main`。先看[线上运行架构](../README.md#线上运行架构)和[采集发布图](diagrams/collection-release.svg)。已有站点排障可直接查看[发布核对表](#发布核对表)和[线上只读检查](runbook.md#线上只读检查)。
 
 ## 仓库初始化与权限
 
@@ -18,7 +18,20 @@
 3. 手动运行 **Collect and maintain status**（`sync.yml`），`mode=sync`。它固定按 5 分钟周期记录统计元数据，读取最新分支，在隔离 staging 完成真实采集、归并、状态和公共校验，然后先更新 data、再更新 gh-pages，最后上传完整 Pages Artifact 并显式部署。没有 durable shell 的 sync／retry 会拒绝，先补 frontend。
 4. 查看发布 job 的部署 URL、验证步骤和 summary，再检查 `/api/v1/manifest.json` 的 `dataMode=live`、快照 ID、生成时间及 UI。看到空态页面表示前端已部署，真实采集完成后才有服务状态。
 
-工作流的发布入口和校验地址固定为 `https://grid.thetamind.ai/`，不直接使用 deploy-pages 可能返回的 HTTP 地址。发布校验为每次尝试附加唯一查询参数，并发送禁止复用缓存的请求头；仍要求 manifest 和 summary 严格匹配本轮发布收据。边缘传播最多等待 120 秒，超时会中止请求并失败，日志保留预期／实际快照 ID、URL 和缓存响应信息。该校验不清理 CDN，也不改变访客的缓存规则；不能把其他轮次的快照当作本轮成功。
+## 发布核对表
+
+以一次正常的 `sync` 为例，沿 [pages.yml](../.github/workflows/pages.yml) 自上而下检查。工作流、数据快照和前端有各自的版本号。先定位同一轮的 run ID 和 attempt，再比较下面的记录。
+
+| 检查点 | 在哪里查 | 成功意味着什么 |
+| --- | --- | --- |
+| 采集和保存 | [workflow-release.ts](../scripts/workflow-release.ts) 的 `snapshots persisted`，`data` 中的 `state/latest.json` 和 `gh-pages` 中的 `.statusgrid-release.json` | 状态的 `run.snapshotId` 与收据的 `snapshotId` 对应。两次分支写入均已完成，站点还需部署 |
+| 上传站点 | Upload complete validated site 产出的 `artifact_id` | 上传的是本轮校验过的站点目录。这个数字标识本次上传的文件包 |
+| 创建部署 | [deploy-pages.ts](../scripts/deploy-pages.ts) 的 `Deploying uploaded artifact` 和 `Created Pages deployment` | 用上一步的 ID、新 `gh-pages` 提交 SHA 和 OIDC 令牌创建部署。用返回的部署 ID 查询状态，等到 `succeed` |
+| 线上验证 | [verify-deployment.ts](../scripts/verify-deployment.ts) 的 `Verified deployed <snapshotId>` | 首页可访问，线上 manifest 和其指向的摘要均为 `live`，两者的快照 ID 均匹配本地发布收据 |
+
+收据里的 `sourceSha` 对应构建前端的源码提交，日常采集可连续复用。收据的 `snapshotId` 对应采集数据。若 `data` 未变，`retry` 复用该 ID，但会创建新的 `gh-pages` 提交和上传包。分支会继续更新，排查历史任务应以当次日志为准。
+
+线上验证固定请求 `https://grid.thetamind.ai/`。每轮尝试附加唯一的 `__statusgrid_verify` 参数并发送禁用缓存的请求头。首次发布空壳时预期 manifest 返回 404。验证最多等待 120 秒，超时则失败。快照不匹配时日志保留预期与实际 ID、URL 和缓存响应信息。验证不会清理 CDN 缓存，也不改变访客的缓存规则。
 
 上传与部署直接传递 `artifact_id`，不再按名称列举 Artifact。GitHub 已有“上传成功但紧接着列举为空”的间歇报告（[deploy-pages #451](https://github.com/actions/deploy-pages/issues/451)、[#458](https://github.com/actions/deploy-pages/issues/458)），单纯延长每轮采集周期并不能消除同一任务内的可见性延迟。Artifact 名称包含 run ID 和 attempt，避免重跑混用产物。
 
@@ -83,9 +96,9 @@ Wrangler 部署会以配置文件中的 `triggers.crons` 替换远端 Cron；采
 1. 在 Worker 的 Cron Events／Workers Logs 中检查连续定时执行。成功日志包含 `event=github_dispatch_accepted`、UTC `scheduledAt`、GitHub HTTP 状态和请求 ID；200／204 仅说明 GitHub 接受请求，不等于采集／部署成功。
 2. 在 GitHub Actions → **Collect and maintain status** 检查对应运行。事件类型为 **workflow_dispatch**；名称类似 `Collect status · sync · Cloudflare 2026-11-27T04:05:00.000Z`。这里的例子对应北京时间 12:05。手动运行保持 `scheduled-at` 为空，名称显示 `manual`。
 3. 检查 publish job 的采集、部署和线上验证步骤成功；比较相邻成功轮次的快照 ID、`generatedAt` 与 `providers[].collection`。工作流成功允许单个来源 stale，需分别检查来源采集情况。
-4. 比较 `data`、`gh-pages` 发布收据和线上 `/api/v1/manifest.json` 的快照 ID、生成时间。验收至少连续三轮：计划时间相隔 5 分钟，每轮成功发布，线上快照持续推进。不要把 Git 分支提交时间当作新的采集时间。
+4. 比较 `data`、`gh-pages` 发布收据和线上 `/api/v1/manifest.json` 的快照 ID。用线上 manifest 的 `generatedAt` 判断数据年龄，收据中没有生成时间。验收时观察至少连续三轮，确认计划时间相隔 5 分钟、每轮成功发布且线上快照持续推进。
 
-页面在前台每 60 秒检查新快照。固定 5 分钟统计周期下，快照年龄达到 10／15 分钟时分别提示延迟／过期。5 分钟是触发目标，Actions 排队、浏览器安装、采集和发布仍会增加延迟；这一方案尚需真实定时运行验收。
+页面在前台每 60 秒检查新快照。固定 5 分钟统计周期下，快照年龄达到 10／15 分钟时分别提示延迟／过期。5 分钟是触发目标，Actions 排队、浏览器安装、采集和发布都会增加延迟。用 [线上只读检查](runbook.md#线上只读检查) 观察实际数据年龄。
 
 ### 5. 故障与暂停
 
@@ -130,6 +143,8 @@ Summary 的 `snapshots persisted` 仅代表持久分支已保存；必须等 Pag
 已有旧发布升级统计算法时，读取会先验证旧状态，再仅在内存重算派生统计。如果重算改变了同一快照的内容，frontend／retry 会报 `Immutable snapshot/revision collision` 并保留旧发布。此时先执行正常 sync 创建新快照，再运行 frontend／retry；旧不可变版本继续保留。不要删除 data／公共目录或覆盖旧路径来绕过校验。首次无数据部署仍按前述顺序进行。
 
 ## CNAME、DNS 与 TLS
+
+生产访问路径为 **客户端 → Cloudflare 边缘节点 → GitHub Pages**。缓存命中时边缘节点可直接响应。定时 Worker 只处理 Cron 事件，网页请求不经过这个 Worker。可用 `curl -sSI https://grid.thetamind.ai/` 查看 `cf-ray`、`cf-cache-status`、`age` 和 `x-github-request-id` 等响应头。单次结果只反映该请求，不能推断所有地区或 JSON 路径的缓存状态。
 
 仓库当前强校验 `public/CNAME` 为 `grid.thetamind.ai`，构建后带入站点，作为 StatusGrid 发布目录的域名一致性产物。**使用 GitHub Actions 发布时，Pages 自身忽略该 CNAME 文件；它不会配置或更改 Pages 的自定义域名与路由。** 管理员必须在 Pages 设置中配置同一自定义域名，并按 GitHub 的域名验证提示完成所有权验证，再在 DNS 管理商为 `grid` 配置指向 `<owner>.github.io` 的 CNAME，目标不要写仓库路径。这个项目按域名根路径构建；未配置自定义域名时，项目站点的 `/repository/` 子路径不能直接当作正式配置。官方说明见 [发布源配置](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) 与 [自定义域名排障](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/troubleshooting-custom-domains-and-github-pages)。
 

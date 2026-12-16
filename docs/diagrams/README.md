@@ -1,6 +1,12 @@
 # 架构图源文件
 
-README 使用此目录的高清 PNG，SVG 是可编辑源文件。三张图分别说明系统边界、采集发布顺序、数据流转与版本一致性，内容以当前代码和工作流为准。
+[项目 README](../../README.md#线上运行架构) 使用此目录的高清 PNG，SVG 是可编辑源文件。下表列出调整各图时应核对的实现。
+
+| 图 | 维护依据 |
+| --- | --- |
+| [线上运行架构](architecture.svg) | [Worker 配置](../../workers/scheduler/wrangler.json)、[入口工作流](../../.github/workflows/)、[前端构建条件](../../scripts/release-policy.ts)和[生产域名](../deployment.md#cnamedns-与-tls) |
+| [采集与发布](collection-release.svg) | [分支读写](../../scripts/update-snapshot.ts)、[发布顺序](../../scripts/publish-release.ts)、[部署](../../scripts/deploy-pages.ts)和[线上验证](../../scripts/verify-deployment.ts) |
+| [数据流与一致读取](data-flow.svg) | [公共 API](../api.md)、[前端轮询](../../src/web/App.tsx)和[客户端校验](../../src/web/data/client.ts) |
 
 修改 SVG 后，从仓库根目录重新导出：
 

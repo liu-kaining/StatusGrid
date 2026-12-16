@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1100" viewBox="0 0 1280 1100" role="img" aria-labelledby="title desc">
   <title id="title">StatusGrid 数据流转与一致读取</title>
-  <desc id="desc">官方公开信号经适配器标准化，与上轮状态合并后生成新的持久状态和公开数据。完整校验通过后，状态保存到 data，公开文件随完整站点部署。浏览器每六十秒发现 manifest，沿版本化路径读取并验证 snapshotId 和归档 revision；RSS 与 Atom 面向订阅者独立导出。</desc>
+  <desc id="desc">官方公开信号经适配器标准化，与上轮状态合并后生成新的持久状态和公开数据。完整校验通过后，状态保存到 data，公开文件随完整站点部署。浏览器在前台每六十秒读取 manifest 和摘要，沿版本化路径读取并验证 snapshotId 和归档 revision；RSS 与 Atom 面向订阅者独立导出。</desc>
   <defs>
     <style>
       text{font-family:"Avenir Next","PingFang SC","Microsoft YaHei",sans-serif;fill:#20362e}
@@ -18,7 +18,7 @@
   <rect width="1280" height="1100" rx="24" fill="#f5f7f3"/>
   <path d="M56 48h38" stroke="#287653" stroke-width="5"/>
   <text x="108" y="54" class="eyebrow">STATUSGRID / DATA CONTRACT</text>
-  <text x="56" y="125" class="title">一次发现，一致读取。</text>
+  <text x="56" y="125" class="title">浏览器如何读取同一份快照</text>
   <text x="56" y="166" class="body">官方信号 → 持久状态 → 版本化公开数据 → 消费端</text>
   <rect x="1152" y="54" width="72" height="42" rx="21" fill="#e5ede5"/>
   <text x="1188" y="83" text-anchor="middle" class="mono">03</text>
@@ -41,13 +41,13 @@
 
   <rect x="56" y="458" width="1168" height="344" rx="18" fill="#eaf0ea" stroke="#c8d6c9"/>
   <text x="82" y="497" class="eyebrow">PUBLIC FILES / 公开数据</text>
-  <text x="1198" y="497" text-anchor="end" class="mono">gh-pages → GitHub Pages</text>
+  <text x="1198" y="497" text-anchor="end" class="mono">GitHub Pages → Cloudflare</text>
 
   <rect x="82" y="550" width="310" height="172" rx="12" fill="#fff" stroke="#ccd7cf"/>
   <rect x="82" y="550" width="5" height="172" rx="2" fill="#287653"/>
   <text x="106" y="594" class="name">manifest</text>
   <text x="106" y="632" class="mono">/api/v1/manifest.json</text>
-  <text x="106" y="679" class="small">当前版本与数据路径入口</text>
+  <text x="106" y="679" class="small">指向版本化摘要与各分片</text>
 
   <path d="M392 607h28v-20h28" class="line"/>
   <path d="M392 663h28v64h28" class="line"/>
@@ -80,12 +80,12 @@
   <text x="1038" y="858" text-anchor="middle" class="label">订阅</text>
 
   <rect x="56" y="902" width="756" height="126" rx="16" fill="#e3eee5" stroke="#8cb49a"/>
-  <text x="80" y="943" class="name">浏览器：校验后展示</text>
-  <text x="80" y="980" class="small">校验 schema + snapshotId + 归档 revision</text>
+  <text x="80" y="943" class="name">浏览器校验后展示</text>
+  <text x="80" y="980" class="small">核对 schema、快照 ID、生成时间、模式、周期及归档 revision</text>
   <text x="80" y="1011" class="small">状态矩阵 · 厂商详情 · 每日聚合 · 历史事件</text>
   <rect x="878" y="902" width="346" height="126" rx="16" fill="#fff" stroke="#ccd7cf"/>
   <text x="902" y="946" class="name">Feed 订阅者</text>
   <text x="902" y="990" class="small">独立读取已发布 XML</text>
   <text x="56" y="1074" class="mono">STATUSGRID</text>
-  <text x="1224" y="1074" text-anchor="end" class="small">不混用跨轮数据 · 页面刷新不触发上游采集</text>
+  <text x="1224" y="1074" text-anchor="end" class="small">页面隐藏时暂停轮询 · 返回前台立即检查 · 刷新只读静态文件</text>
 </svg>

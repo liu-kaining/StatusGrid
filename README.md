@@ -8,17 +8,19 @@
 
 ## 架构与流程
 
-### 整体架构
+### 线上运行架构
 
-采集在 GitHub Actions 中执行，浏览器读取 GitHub Pages 上的静态文件。Cloudflare Worker 负责定时调用 GitHub API，不承载网页或存储采集数据。
+Cloudflare 在两条路径上承担不同职责。每 5 分钟，定时 Worker 触发 GitHub Actions 采集。访客打开 [grid.thetamind.ai](https://grid.thetamind.ai/) 时，Cloudflare 边缘节点提供缓存内容或向 GitHub Pages 回源。浏览器、API 客户端和订阅器都读取静态文件，访问量不会增加厂商采集次数。
 
-![整体架构：Cloudflare 定时触发 Actions，使用 data 与 gh-pages 分支持久化，再显式部署 GitHub Pages。](docs/diagrams/architecture.png)
+![线上运行架构。Worker 定时触发 Actions，状态与站点分别保存。Actions 部署 GitHub Pages，访客通过 Cloudflare 访问，备份任务独立读取 data。](docs/diagrams/architecture.png)
 
-`main` 推送后会检查前端输入指纹，有变化才重新构建；日常定时采集复用 `gh-pages` 中的前端。Worker 单独部署，GitHub 原生采集 Cron 已关闭。写入 `gh-pages` 与部署 Pages 是两个步骤。
+[`sync.yml`](.github/workflows/sync.yml) 复用 `gh-pages` 中的前端。推送到 `main` 时，[`frontend.yml`](.github/workflows/frontend.yml) 按[前端输入指纹](scripts/release-policy.ts)决定是否重新构建。两者共用 [`pages.yml`](.github/workflows/pages.yml) 发布，和每日备份一起在 `statusgrid-release` 组内排队执行。[定时 Worker](workers/scheduler/index.js) 单独部署。
 
 ### 每轮采集与发布
 
-![采集发布流程：定时触发、恢复输入、采集合并、完整校验、依序保存分支、部署并验证本次快照；失败时可用 retry 恢复发布。](docs/diagrams/collection-release.png)
+![采集发布流程。从分支恢复、采集合并、校验并保存，再用上传返回的 Artifact ID 部署，最后核对线上快照。](docs/diagrams/collection-release.png)
+
+每轮采集后，Actions 先保存 `data` 和 `gh-pages`，再上传完整站点，用返回的 `artifact_id` 和新 `gh-pages` 提交 SHA 部署 Pages。最后通过 HTTPS 检查首页是否可用，并核对 manifest 和版本化摘要的 `snapshotId` 是否都与发布收据一致。各标识的用途见[发布核对表](docs/deployment.md#发布核对表)。
 
 单个来源失败会保留上次可信结果，并标记 `stale`；从未成功的来源标记 `missing`。这类结果可以随其他来源一起发布；状态损坏或整体校验失败则停止发布。
 
@@ -67,9 +69,10 @@ npm run dev -- --port 5174
 | --- | --- |
 | `main` | 源码、工作流、注册表和必要测试 |
 | `data` | 采集状态、事件、观测记录、日统计和通知去重账本 |
-| `gh-pages` | 完整前端、公开 API 和 Feed；由 Actions 上传至 Pages |
+| `gh-pages` | 完整站点快照，含前端、公开 API、Feed 和发布收据 |
 | 本地 `.statusgrid/state` | 本机采集状态，Git 忽略 |
-| Actions Artifact | 每日状态备份，保留 30 天 |
+| Pages Artifact | 当次校验通过的完整站点，供 Pages API 部署 |
+| 备份 Artifact | 每日校验并打包的 `data` 状态，保留 30 天 |
 
 Runner 的临时目录用于处理当次任务；下一轮从 `data` 恢复状态。观测与日统计保留滚动 90 天，事件按月持续归档，因此总存储会随历史增长。存储布局、保留策略与恢复步骤见 [运行手册](docs/runbook.md)。
 
