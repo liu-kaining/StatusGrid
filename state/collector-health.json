@@ -1,0 +1,225 @@
+{
+  "schemaVersion": "1.0",
+  "providers": {
+    "cloudflare": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-19T13:26:10.042Z",
+      "lastSuccessAt": "2026-12-19T13:26:10.042Z",
+      "sourceUpdatedAt": "2026-12-19T12:42:24.084Z",
+      "durationMs": 306.41370800000004,
+      "consecutiveFailures": 0
+    },
+    "github": {
+      "outcome": "partial",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-19T13:26:10.296Z",
+      "lastSuccessAt": "2026-12-19T13:26:10.296Z",
+      "sourceUpdatedAt": "2026-12-19T12:44:00.013Z",
+      "durationMs": 552.8980139999994,
+      "consecutiveFailures": 0
+    },
+    "claude": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-19T13:26:10.281Z",
+      "lastSuccessAt": "2026-12-19T13:26:10.281Z",
+      "sourceUpdatedAt": "2026-12-19T12:44:22.528Z",
+      "durationMs": 537.655283,
+      "consecutiveFailures": 0
+    },
+    "openai": {
+      "outcome": "failure",
+      "freshness": "stale",
+      "reason": "coverage_incomplete",
+      "message": "incident.io current summaries conflict",
+      "lastCheckedAt": "2026-12-19T13:26:13.159Z",
+      "lastSuccessAt": "2026-12-14T15:26:24.711Z",
+      "sourceUpdatedAt": null,
+      "durationMs": 3414.842892999999,
+      "consecutiveFailures": 1411
+    },
+    "moonshot": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-19T13:26:10.864Z",
+      "lastSuccessAt": "2026-12-19T13:26:10.864Z",
+      "sourceUpdatedAt": "2026-12-19T12:44:29.026Z",
+      "durationMs": 1119.0548929999995,
+      "consecutiveFailures": 0
+    },
+    "deepseek": {
+      "outcome": "partial",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-19T13:26:11.227Z",
+      "lastSuccessAt": "2026-12-19T13:26:11.227Z",
+      "sourceUpdatedAt": "2026-12-19T13:25:58.688Z",
+      "durationMs": 1481.6052320000008,
+      "consecutiveFailures": 0
+    },
+    "minimax": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-19T13:26:11.720Z",
+      "lastSuccessAt": "2026-12-19T13:26:11.720Z",
+      "sourceUpdatedAt": "2026-12-19T13:26:11.964Z",
+      "durationMs": 1677.9098249999988,
+      "consecutiveFailures": 0
+    },
+    "streamlake": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-19T13:26:11.723Z",
+      "lastSuccessAt": "2026-12-19T13:26:11.723Z",
+      "sourceUpdatedAt": "2026-12-19T13:26:11.911Z",
+      "durationMs": 1441.7859169999992,
+      "consecutiveFailures": 0
+    },
+    "xai": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-19T13:26:10.957Z",
+      "lastSuccessAt": "2026-12-19T13:26:10.957Z",
+      "sourceUpdatedAt": "2026-12-19T13:26:09.025Z",
+      "durationMs": 661.2806369999998,
+      "consecutiveFailures": 0
+    },
+    "devin": {
+      "outcome": "partial",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-19T13:26:11.345Z",
+      "lastSuccessAt": "2026-12-19T13:26:11.345Z",
+      "sourceUpdatedAt": "2026-12-19T12:44:25.808Z",
+      "durationMs": 480.25214199999937,
+      "consecutiveFailures": 0
+    },
+    "opencode": {
+      "outcome": "failure",
+      "freshness": "stale",
+      "reason": "coverage_incomplete",
+      "message": "model.status has no monitoring data",
+      "lastCheckedAt": "2026-12-19T13:26:11.268Z",
+      "lastSuccessAt": "2026-12-19T10:06:22.397Z",
+      "sourceUpdatedAt": "2026-12-19T10:05:46.738Z",
+      "durationMs": 310.52368000000024,
+      "consecutiveFailures": 40
+    },
+    "factory": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-19T13:26:11.741Z",
+      "lastSuccessAt": "2026-12-19T13:26:11.741Z",
+      "sourceUpdatedAt": "2026-12-19T12:44:21.996Z",
+      "durationMs": 513.1003760000003,
+      "consecutiveFailures": 0
+    },
+    "zed": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-19T13:26:11.632Z",
+      "lastSuccessAt": "2026-12-19T13:26:11.632Z",
+      "sourceUpdatedAt": null,
+      "durationMs": 364.02676000000065,
+      "consecutiveFailures": 0
+    },
+    "gcp": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-19T13:26:11.509Z",
+      "lastSuccessAt": "2026-12-19T13:26:11.509Z",
+      "sourceUpdatedAt": null,
+      "durationMs": 164.50180199999886,
+      "consecutiveFailures": 0
+    },
+    "apple-cn": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-19T13:26:11.788Z",
+      "lastSuccessAt": "2026-12-19T13:26:11.788Z",
+      "sourceUpdatedAt": null,
+      "durationMs": 279.08341100000143,
+      "consecutiveFailures": 0
+    },
+    "azure": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-19T13:26:15.999Z",
+      "lastSuccessAt": "2026-12-19T13:26:15.999Z",
+      "sourceUpdatedAt": null,
+      "durationMs": 4367.403665,
+      "consecutiveFailures": 0
+    },
+    "aws-cn": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-19T13:26:25.676Z",
+      "lastSuccessAt": "2026-12-19T13:26:25.676Z",
+      "sourceUpdatedAt": null,
+      "durationMs": 13955.972058000001,
+      "consecutiveFailures": 0
+    },
+    "tencent-cloud": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-19T13:26:17.884Z",
+      "lastSuccessAt": "2026-12-19T13:26:17.884Z",
+      "sourceUpdatedAt": null,
+      "durationMs": 6160.850338,
+      "consecutiveFailures": 0
+    },
+    "aliyun": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2026-12-19T13:26:24.488Z",
+      "lastSuccessAt": "2026-12-19T13:26:24.488Z",
+      "sourceUpdatedAt": null,
+      "durationMs": 12747.422445,
+      "consecutiveFailures": 0
+    },
+    "baidu-cloud": {
+      "outcome": "failure",
+      "freshness": "stale",
+      "reason": "http_error",
+      "message": "Browser collection failed for baidu-cloud",
+      "lastCheckedAt": "2026-12-19T13:26:41.824Z",
+      "lastSuccessAt": "2026-12-19T13:21:43.414Z",
+      "sourceUpdatedAt": null,
+      "durationMs": 30035.880614,
+      "consecutiveFailures": 1
+    }
+  }
+}
