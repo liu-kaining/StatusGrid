@@ -1,0 +1,2422 @@
+{
+  "schemaVersion": "1.0",
+  "provider": {
+    "providerId": "minimax",
+    "officialStatusUrl": "https://status.minimax.cn/",
+    "result": {
+      "providerId": "minimax",
+      "reportedStatus": "operational",
+      "components": [
+        {
+          "id": "minimax:01M88QV58SMAA318DVA1HBG6Y8",
+          "upstreamId": "01M88QV58SMAA318DVA1HBG6Y8",
+          "groupId": null,
+          "name": "文本模型",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        },
+        {
+          "id": "minimax:01M88QV58TPECB40H48WHBVTTM",
+          "upstreamId": "01M88QV58TPECB40H48WHBVTTM",
+          "groupId": null,
+          "name": "图片生成",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        },
+        {
+          "id": "minimax:01M88QV58T3NDJ8FM1GKW8FXFA",
+          "upstreamId": "01M88QV58T3NDJ8FM1GKW8FXFA",
+          "groupId": "minimax:01M88QV2PB9WV1QPBNTTQZQH84",
+          "name": "Hailuo 系列",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        },
+        {
+          "id": "minimax:01M88QV58T6S2FM4J6NV7RCC88",
+          "upstreamId": "01M88QV58T6S2FM4J6NV7RCC88",
+          "groupId": null,
+          "name": "语音合成",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        },
+        {
+          "id": "minimax:01M88QV58T8V7789S99D80DKRC",
+          "upstreamId": "01M88QV58T8V7789S99D80DKRC",
+          "groupId": "minimax:01M88QV2PB9WV1QPBNTTQZQH84",
+          "name": "H3 系列",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        }
+      ],
+      "incidents": [
+        {
+          "sourceIdentity": "minimax:7465702799511",
+          "providerId": "minimax",
+          "upstreamId": "7465702799511",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2027-01-01T23:33:47.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2027-01-01T23:59:47.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2027-01-01T23:59:47.000Z",
+          "durationMinutes": 26,
+          "sourceUrl": "https://status.minimax.cn/incidents/7465702799511",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MB9SMCMTTXMEMFKMYX9V33SZ",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2027-01-01T23:33:47.000Z"
+            },
+            {
+              "id": "01MB9V3ZZ694WSRZ6QKC3AGF4G",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2027-01-01T23:59:47.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7456972175558",
+          "providerId": "minimax",
+          "upstreamId": "7456972175558",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-31T00:11:47.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-31T00:12:47.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-31T00:12:47.000Z",
+          "durationMinutes": 1,
+          "sourceUrl": "https://status.minimax.cn/incidents/7456972175558",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MB4Q0H71WWHH3G7N7XX66NA6",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-31T00:11:47.000Z"
+            },
+            {
+              "id": "01MB4Q2BKXV530J37H4X2NAAP9",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-31T00:12:47.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7456397667414",
+          "providerId": "minimax",
+          "upstreamId": "7456397667414",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-30T21:04:46.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-30T21:07:46.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-30T21:07:46.000Z",
+          "durationMinutes": 3,
+          "sourceUrl": "https://status.minimax.cn/incidents/7456397667414",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MB4CA3AY002EV1DBEJ9DB2CT",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-30T21:04:46.000Z"
+            },
+            {
+              "id": "01MB4CFK3N22CDDWESV7H4Z36N",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-30T21:07:46.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7448219499624",
+          "providerId": "minimax",
+          "upstreamId": "7448219499624",
+          "kind": "incident",
+          "title": "文本模型 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58SMAA318DVA1HBG6Y8"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-29T00:42:37.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-29T00:48:37.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-29T00:48:37.000Z",
+          "durationMinutes": 6,
+          "sourceUrl": "https://status.minimax.cn/incidents/7448219499624",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAZKZH5KD2F8CANQ1G0PCJPK",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-29T00:42:37.000Z"
+            },
+            {
+              "id": "01MAZMAGV3SZMRRYQSCDVQA6AX",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-29T00:48:37.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7448034151000",
+          "providerId": "minimax",
+          "upstreamId": "7448034151000",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-28T23:42:17.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-28T23:45:17.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-28T23:45:17.000Z",
+          "durationMinutes": 3,
+          "sourceUrl": "https://status.minimax.cn/incidents/7448034151000",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAZGH1XN3DN3E1QQ4F9TR7DD",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-28T23:42:17.000Z"
+            },
+            {
+              "id": "01MAZGPHQEXJPYP2M0VPT2984A",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-28T23:45:17.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7445036932728",
+          "providerId": "minimax",
+          "upstreamId": "7445036932728",
+          "kind": "incident",
+          "title": "文本模型 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58SMAA318DVA1HBG6Y8"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-28T07:26:37.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-28T07:27:37.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-28T07:27:37.000Z",
+          "durationMinutes": 1,
+          "sourceUrl": "https://status.minimax.cn/incidents/7445036932728",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAXRPJGTKWR73BXDX7A4CZRH",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-28T07:26:37.000Z"
+            },
+            {
+              "id": "01MAXRRCYJTADHJN6A2K9N760W",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-28T07:27:37.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7444996985976",
+          "providerId": "minimax",
+          "upstreamId": "7444996985976",
+          "kind": "incident",
+          "title": "文本模型 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58SMAA318DVA1HBG6Y8"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-28T07:13:37.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-28T07:15:37.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-28T07:15:37.000Z",
+          "durationMinutes": 2,
+          "sourceUrl": "https://status.minimax.cn/incidents/7444996985976",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAXQYRK8HJXY62NNDQNP2QBK",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-28T07:13:37.000Z"
+            },
+            {
+              "id": "01MAXR2DS34A3W834BNAK0KSYG",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-28T07:15:37.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7434655543514",
+          "providerId": "minimax",
+          "upstreamId": "7434655543514",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-25T23:07:16.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-25T23:10:16.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-25T23:10:16.000Z",
+          "durationMinutes": 3,
+          "sourceUrl": "https://status.minimax.cn/incidents/7434655543514",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAQQAS7KV9S33R5Y529S202J",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-25T23:07:16.000Z"
+            },
+            {
+              "id": "01MAQQG92XKB9Y3GC8SP528FWW",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-25T23:10:16.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7431742852216",
+          "providerId": "minimax",
+          "upstreamId": "7431742852216",
+          "kind": "incident",
+          "title": "文本模型 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58SMAA318DVA1HBG6Y8"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-25T07:19:07.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-25T07:20:07.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-25T07:20:07.000Z",
+          "durationMinutes": 1,
+          "sourceUrl": "https://status.minimax.cn/incidents/7431742852216",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAP12P24S8ZDP9A1DXDKRRFQ",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-25T07:19:07.000Z"
+            },
+            {
+              "id": "01MAP14GP4J5T8AN7HC67EJJ5Y",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-25T07:20:07.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7427385790507",
+          "providerId": "minimax",
+          "upstreamId": "7427385790507",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-24T07:40:48.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-24T07:48:48.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-24T07:48:48.000Z",
+          "durationMinutes": 8,
+          "sourceUrl": "https://status.minimax.cn/incidents/7427385790507",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAKFXNPQJ4YS3VQR5ZQJGB99",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-24T07:40:48.000Z"
+            },
+            {
+              "id": "01MAKGCA9Y2WJFASAN39M22D7R",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-24T07:48:48.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7427376638631",
+          "providerId": "minimax",
+          "upstreamId": "7427376638631",
+          "kind": "incident",
+          "title": "图片生成 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58TPECB40H48WHBVTTM"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-24T07:37:49.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-24T07:48:45.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-24T07:48:45.000Z",
+          "durationMinutes": 10.933333333333334,
+          "sourceUrl": "https://status.minimax.cn/incidents/7427376638631",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAKFR74PXVWVAXYGKCFH7NHC",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-24T07:37:49.000Z"
+            },
+            {
+              "id": "01MAKGC6TS3R1HSWMH3F7F1GDS",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-24T07:48:45.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7424187730087",
+          "providerId": "minimax",
+          "upstreamId": "7424187730087",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-23T14:19:46.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-23T14:28:46.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-23T14:28:46.000Z",
+          "durationMinutes": 9,
+          "sourceUrl": "https://status.minimax.cn/incidents/7424187730087",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAHMBFH9D6KCVR6HMCB44VE3",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-23T14:19:46.000Z"
+            },
+            {
+              "id": "01MAHMVYNWS451SDVJACAWV6VD",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-23T14:28:46.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7421574977133",
+          "providerId": "minimax",
+          "upstreamId": "7421574977133",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-23T00:09:16.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-23T00:10:16.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-23T00:10:16.000Z",
+          "durationMinutes": 1,
+          "sourceUrl": "https://status.minimax.cn/incidents/7421574977133",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAG3P57PNGVPD5J4VMNGP5KJ",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-23T00:09:16.000Z"
+            },
+            {
+              "id": "01MAG3QZSQMGYGBFCSEYNVJJ3M",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-23T00:10:16.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7421530487917",
+          "providerId": "minimax",
+          "upstreamId": "7421530487917",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-22T23:54:47.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-22T23:58:47.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-22T23:58:47.000Z",
+          "durationMinutes": 4,
+          "sourceUrl": "https://status.minimax.cn/incidents/7421530487917",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAG2VMNKM35QGCTJ5GT9W76S",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-22T23:54:47.000Z"
+            },
+            {
+              "id": "01MAG32YWP97BJ52VY7A1VQG24",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-22T23:58:47.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7418603898982",
+          "providerId": "minimax",
+          "upstreamId": "7418603898982",
+          "kind": "incident",
+          "title": "文本模型 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58SMAA318DVA1HBG6Y8"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-22T08:02:07.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-22T08:04:07.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-22T08:04:07.000Z",
+          "durationMinutes": 2,
+          "sourceUrl": "https://status.minimax.cn/incidents/7418603898982",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAECB8DB46516VDVM49KZ5KD",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-22T08:02:07.000Z"
+            },
+            {
+              "id": "01MAECEXKZP3XQ05WWDZSWY8MV",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-22T08:04:07.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7417076027469",
+          "providerId": "minimax",
+          "upstreamId": "7417076027469",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-21T23:44:46.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-21T23:50:45.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-21T23:50:45.000Z",
+          "durationMinutes": 5.983333333333333,
+          "sourceUrl": "https://status.minimax.cn/incidents/7417076027469",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MADFWJJHX5SDDTCAAHJ4ZZSF",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-21T23:44:46.000Z"
+            },
+            {
+              "id": "01MADG7HYF2HEH0NAS7C4S9SFR",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-21T23:50:45.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7412500274765",
+          "providerId": "minimax",
+          "upstreamId": "7412500274765",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-20T22:55:15.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-20T22:56:16.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-20T22:56:16.000Z",
+          "durationMinutes": 1.0166666666666666,
+          "sourceUrl": "https://status.minimax.cn/incidents/7412500274765",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAATN70ZD5ABHV3SNTNSXPS2",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-20T22:55:15.000Z"
+            },
+            {
+              "id": "01MAATQ1NS166WVS0Y86TC2ZZ6",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-20T22:56:16.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7408376155213",
+          "providerId": "minimax",
+          "upstreamId": "7408376155213",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-20T00:32:46.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-20T00:33:46.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-20T00:33:46.000Z",
+          "durationMinutes": 1,
+          "sourceUrl": "https://status.minimax.cn/incidents/7408376155213",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MA8DV1NVTWTNT9Q3KH9ZVB7Q",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-20T00:32:46.000Z"
+            },
+            {
+              "id": "01MA8DWW36BKHVFYP7H8PFRFQK",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-20T00:33:46.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7397576787164",
+          "providerId": "minimax",
+          "upstreamId": "7397576787164",
+          "kind": "incident",
+          "title": "语音合成 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T6S2FM4J6NV7RCC88"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-17T13:57:21.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-17T14:01:21.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-17T14:01:21.000Z",
+          "durationMinutes": 4,
+          "sourceUrl": "https://status.minimax.cn/incidents/7397576787164",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MA24P42RQ65TSY0EY0MHMX5V",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-17T13:57:21.000Z"
+            },
+            {
+              "id": "01MA24XEDNQ6H6Q789QFKR1JPP",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-17T14:01:21.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7397549236748",
+          "providerId": "minimax",
+          "upstreamId": "7397549236748",
+          "kind": "incident",
+          "title": "语音合成 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T6S2FM4J6NV7RCC88"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-17T13:48:23.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-17T13:54:23.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-17T13:54:23.000Z",
+          "durationMinutes": 6,
+          "sourceUrl": "https://status.minimax.cn/incidents/7397549236748",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MA245PKF9VZ6NCSS47VJ5HTV",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-17T13:48:23.000Z"
+            },
+            {
+              "id": "01MA24GP95WG574SMJ2SGQ1TDB",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-17T13:54:23.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7383214563852",
+          "providerId": "minimax",
+          "upstreamId": "7383214563852",
+          "kind": "incident",
+          "title": "文本模型 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58SMAA318DVA1HBG6Y8"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-14T08:02:09.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-14T08:03:09.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-14T08:03:09.000Z",
+          "durationMinutes": 1,
+          "sourceUrl": "https://status.minimax.cn/incidents/7383214563852",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01M9SS5JDEYBKNJ3G6NACA0HW5",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-14T08:02:09.000Z"
+            },
+            {
+              "id": "01M9SS7D08K0T2N0A5F9F7Q19A",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-14T08:03:09.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7382474118876",
+          "providerId": "minimax",
+          "upstreamId": "7382474118876",
+          "kind": "incident",
+          "title": "文本模型 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58SMAA318DVA1HBG6Y8"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-14T04:01:07.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-14T04:03:07.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-14T04:03:07.000Z",
+          "durationMinutes": 2,
+          "sourceUrl": "https://status.minimax.cn/incidents/7382474118876",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01M9SBC7HNXZCV3CVZ1CCJRQDR",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-14T04:01:07.000Z"
+            },
+            {
+              "id": "01M9SBFWR22K7NEMW9TJT77QBQ",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-14T04:03:07.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7382458777308",
+          "providerId": "minimax",
+          "upstreamId": "7382458777308",
+          "kind": "incident",
+          "title": "文本模型 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58SMAA318DVA1HBG6Y8"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-14T03:56:07.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-14T03:59:07.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-14T03:59:07.000Z",
+          "durationMinutes": 3,
+          "sourceUrl": "https://status.minimax.cn/incidents/7382458777308",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01M9SB32XR0X1VS7Q3Q9STA8YN",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-14T03:56:07.000Z"
+            },
+            {
+              "id": "01M9SB8JNWEQ1ZPFQN6S9T3X5Z",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-14T03:59:07.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7360760152216",
+          "providerId": "minimax",
+          "upstreamId": "7360760152216",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-09T06:12:46.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-09T06:26:46.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-09T06:26:46.000Z",
+          "durationMinutes": 14,
+          "sourceUrl": "https://status.minimax.cn/incidents/7360760152216",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01M9CPXPG9X6QMRKA3R0VD38CB",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-09T06:12:46.000Z"
+            },
+            {
+              "id": "01M9CQQAXPN4MKYMAGRME7J5SG",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-09T06:26:46.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7360752325674",
+          "providerId": "minimax",
+          "upstreamId": "7360752325674",
+          "kind": "incident",
+          "title": "图片生成 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58TPECB40H48WHBVTTM"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-09T06:10:13.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-09T06:26:13.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-09T06:26:13.000Z",
+          "durationMinutes": 16,
+          "sourceUrl": "https://status.minimax.cn/incidents/7360752325674",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01M9CPS17AWTTY0VV1YY9A9ZZE",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-09T06:10:13.000Z"
+            },
+            {
+              "id": "01M9CQPAJHHG0HXFDGMPTHG9M8",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-09T06:26:13.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7360749007000",
+          "providerId": "minimax",
+          "upstreamId": "7360749007000",
+          "kind": "incident",
+          "title": "文本模型 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58SMAA318DVA1HBG6Y8"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-09T06:09:09.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-09T06:19:08.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-09T06:19:08.000Z",
+          "durationMinutes": 9.983333333333333,
+          "sourceUrl": "https://status.minimax.cn/incidents/7360749007000",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01M9CPQ1XQ8C52ANG449JGPZQK",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-09T06:09:09.000Z"
+            },
+            {
+              "id": "01M9CQ9BMT8C7HJDEYPK2G7NDF",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-09T06:19:08.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7353845171760",
+          "providerId": "minimax",
+          "upstreamId": "7353845171760",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-07T16:41:48.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-07T16:43:48.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-07T16:43:48.000Z",
+          "durationMinutes": 2,
+          "sourceUrl": "https://status.minimax.cn/incidents/7353845171760",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01M98P41Q2RR4G600QC4SD910C",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-07T16:41:48.000Z"
+            },
+            {
+              "id": "01M98P7Q551MWCFE5ZFX4PRE4J",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-07T16:43:48.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7348868695600",
+          "providerId": "minimax",
+          "upstreamId": "7348868695600",
+          "kind": "incident",
+          "title": "语音合成 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T6S2FM4J6NV7RCC88"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-06T13:41:51.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-06T13:45:51.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-06T13:45:51.000Z",
+          "durationMinutes": 4,
+          "sourceUrl": "https://status.minimax.cn/incidents/7348868695600",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01M95SDTZ368MEJ8J0T20W7C0R",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-06T13:41:51.000Z"
+            },
+            {
+              "id": "01M95SN56Y3MB6GBPQPP8TPF92",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-06T13:45:51.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        }
+      ],
+      "sourceUpdatedAt": "2027-01-02T12:51:18.507Z",
+      "coverage": {
+        "basis": "official_public",
+        "regions": [],
+        "componentScope": "full",
+        "currentState": "complete",
+        "history": "native",
+        "observedSince": "2026-11-27T07:36:18.852Z",
+        "nativeHistoryEarliestAt": "2026-12-06T13:41:51.000Z",
+        "limitation": "Native history covers only the supplied calendar/list window; feeds do not establish incident start times"
+      },
+      "evidence": {
+        "requiredChecks": [
+          {
+            "name": "ssr_components",
+            "passed": true,
+            "checkedAt": "2027-01-02T12:51:15.425Z"
+          },
+          {
+            "name": "ssr_active_changes",
+            "passed": true,
+            "checkedAt": "2027-01-02T12:51:15.425Z"
+          }
+        ],
+        "historyCompleteThrough": null,
+        "historyError": null,
+        "currentIncidentIds": [],
+        "warnings": []
+      }
+    },
+    "lastTrustedResult": {
+      "providerId": "minimax",
+      "reportedStatus": "operational",
+      "components": [
+        {
+          "id": "minimax:01M88QV58SMAA318DVA1HBG6Y8",
+          "upstreamId": "01M88QV58SMAA318DVA1HBG6Y8",
+          "groupId": null,
+          "name": "文本模型",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        },
+        {
+          "id": "minimax:01M88QV58TPECB40H48WHBVTTM",
+          "upstreamId": "01M88QV58TPECB40H48WHBVTTM",
+          "groupId": null,
+          "name": "图片生成",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        },
+        {
+          "id": "minimax:01M88QV58T3NDJ8FM1GKW8FXFA",
+          "upstreamId": "01M88QV58T3NDJ8FM1GKW8FXFA",
+          "groupId": "minimax:01M88QV2PB9WV1QPBNTTQZQH84",
+          "name": "Hailuo 系列",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        },
+        {
+          "id": "minimax:01M88QV58T6S2FM4J6NV7RCC88",
+          "upstreamId": "01M88QV58T6S2FM4J6NV7RCC88",
+          "groupId": null,
+          "name": "语音合成",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        },
+        {
+          "id": "minimax:01M88QV58T8V7789S99D80DKRC",
+          "upstreamId": "01M88QV58T8V7789S99D80DKRC",
+          "groupId": "minimax:01M88QV2PB9WV1QPBNTTQZQH84",
+          "name": "H3 系列",
+          "aliases": [],
+          "region": null,
+          "reportedStatus": "operational"
+        }
+      ],
+      "incidents": [
+        {
+          "sourceIdentity": "minimax:7465702799511",
+          "providerId": "minimax",
+          "upstreamId": "7465702799511",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2027-01-01T23:33:47.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2027-01-01T23:59:47.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2027-01-01T23:59:47.000Z",
+          "durationMinutes": 26,
+          "sourceUrl": "https://status.minimax.cn/incidents/7465702799511",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MB9SMCMTTXMEMFKMYX9V33SZ",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2027-01-01T23:33:47.000Z"
+            },
+            {
+              "id": "01MB9V3ZZ694WSRZ6QKC3AGF4G",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2027-01-01T23:59:47.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7456972175558",
+          "providerId": "minimax",
+          "upstreamId": "7456972175558",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-31T00:11:47.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-31T00:12:47.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-31T00:12:47.000Z",
+          "durationMinutes": 1,
+          "sourceUrl": "https://status.minimax.cn/incidents/7456972175558",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MB4Q0H71WWHH3G7N7XX66NA6",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-31T00:11:47.000Z"
+            },
+            {
+              "id": "01MB4Q2BKXV530J37H4X2NAAP9",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-31T00:12:47.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7456397667414",
+          "providerId": "minimax",
+          "upstreamId": "7456397667414",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-30T21:04:46.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-30T21:07:46.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-30T21:07:46.000Z",
+          "durationMinutes": 3,
+          "sourceUrl": "https://status.minimax.cn/incidents/7456397667414",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MB4CA3AY002EV1DBEJ9DB2CT",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-30T21:04:46.000Z"
+            },
+            {
+              "id": "01MB4CFK3N22CDDWESV7H4Z36N",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-30T21:07:46.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7448219499624",
+          "providerId": "minimax",
+          "upstreamId": "7448219499624",
+          "kind": "incident",
+          "title": "文本模型 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58SMAA318DVA1HBG6Y8"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-29T00:42:37.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-29T00:48:37.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-29T00:48:37.000Z",
+          "durationMinutes": 6,
+          "sourceUrl": "https://status.minimax.cn/incidents/7448219499624",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAZKZH5KD2F8CANQ1G0PCJPK",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-29T00:42:37.000Z"
+            },
+            {
+              "id": "01MAZMAGV3SZMRRYQSCDVQA6AX",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-29T00:48:37.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7448034151000",
+          "providerId": "minimax",
+          "upstreamId": "7448034151000",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-28T23:42:17.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-28T23:45:17.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-28T23:45:17.000Z",
+          "durationMinutes": 3,
+          "sourceUrl": "https://status.minimax.cn/incidents/7448034151000",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAZGH1XN3DN3E1QQ4F9TR7DD",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-28T23:42:17.000Z"
+            },
+            {
+              "id": "01MAZGPHQEXJPYP2M0VPT2984A",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-28T23:45:17.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7445036932728",
+          "providerId": "minimax",
+          "upstreamId": "7445036932728",
+          "kind": "incident",
+          "title": "文本模型 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58SMAA318DVA1HBG6Y8"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-28T07:26:37.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-28T07:27:37.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-28T07:27:37.000Z",
+          "durationMinutes": 1,
+          "sourceUrl": "https://status.minimax.cn/incidents/7445036932728",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAXRPJGTKWR73BXDX7A4CZRH",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-28T07:26:37.000Z"
+            },
+            {
+              "id": "01MAXRRCYJTADHJN6A2K9N760W",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-28T07:27:37.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7444996985976",
+          "providerId": "minimax",
+          "upstreamId": "7444996985976",
+          "kind": "incident",
+          "title": "文本模型 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58SMAA318DVA1HBG6Y8"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-28T07:13:37.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-28T07:15:37.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-28T07:15:37.000Z",
+          "durationMinutes": 2,
+          "sourceUrl": "https://status.minimax.cn/incidents/7444996985976",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAXQYRK8HJXY62NNDQNP2QBK",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-28T07:13:37.000Z"
+            },
+            {
+              "id": "01MAXR2DS34A3W834BNAK0KSYG",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-28T07:15:37.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7434655543514",
+          "providerId": "minimax",
+          "upstreamId": "7434655543514",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-25T23:07:16.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-25T23:10:16.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-25T23:10:16.000Z",
+          "durationMinutes": 3,
+          "sourceUrl": "https://status.minimax.cn/incidents/7434655543514",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAQQAS7KV9S33R5Y529S202J",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-25T23:07:16.000Z"
+            },
+            {
+              "id": "01MAQQG92XKB9Y3GC8SP528FWW",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-25T23:10:16.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7431742852216",
+          "providerId": "minimax",
+          "upstreamId": "7431742852216",
+          "kind": "incident",
+          "title": "文本模型 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58SMAA318DVA1HBG6Y8"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-25T07:19:07.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-25T07:20:07.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-25T07:20:07.000Z",
+          "durationMinutes": 1,
+          "sourceUrl": "https://status.minimax.cn/incidents/7431742852216",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAP12P24S8ZDP9A1DXDKRRFQ",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-25T07:19:07.000Z"
+            },
+            {
+              "id": "01MAP14GP4J5T8AN7HC67EJJ5Y",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-25T07:20:07.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7427385790507",
+          "providerId": "minimax",
+          "upstreamId": "7427385790507",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-24T07:40:48.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-24T07:48:48.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-24T07:48:48.000Z",
+          "durationMinutes": 8,
+          "sourceUrl": "https://status.minimax.cn/incidents/7427385790507",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAKFXNPQJ4YS3VQR5ZQJGB99",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-24T07:40:48.000Z"
+            },
+            {
+              "id": "01MAKGCA9Y2WJFASAN39M22D7R",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-24T07:48:48.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7427376638631",
+          "providerId": "minimax",
+          "upstreamId": "7427376638631",
+          "kind": "incident",
+          "title": "图片生成 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58TPECB40H48WHBVTTM"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-24T07:37:49.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-24T07:48:45.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-24T07:48:45.000Z",
+          "durationMinutes": 10.933333333333334,
+          "sourceUrl": "https://status.minimax.cn/incidents/7427376638631",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAKFR74PXVWVAXYGKCFH7NHC",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-24T07:37:49.000Z"
+            },
+            {
+              "id": "01MAKGC6TS3R1HSWMH3F7F1GDS",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-24T07:48:45.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7424187730087",
+          "providerId": "minimax",
+          "upstreamId": "7424187730087",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-23T14:19:46.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-23T14:28:46.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-23T14:28:46.000Z",
+          "durationMinutes": 9,
+          "sourceUrl": "https://status.minimax.cn/incidents/7424187730087",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAHMBFH9D6KCVR6HMCB44VE3",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-23T14:19:46.000Z"
+            },
+            {
+              "id": "01MAHMVYNWS451SDVJACAWV6VD",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-23T14:28:46.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7421574977133",
+          "providerId": "minimax",
+          "upstreamId": "7421574977133",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-23T00:09:16.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-23T00:10:16.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-23T00:10:16.000Z",
+          "durationMinutes": 1,
+          "sourceUrl": "https://status.minimax.cn/incidents/7421574977133",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAG3P57PNGVPD5J4VMNGP5KJ",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-23T00:09:16.000Z"
+            },
+            {
+              "id": "01MAG3QZSQMGYGBFCSEYNVJJ3M",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-23T00:10:16.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7421530487917",
+          "providerId": "minimax",
+          "upstreamId": "7421530487917",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-22T23:54:47.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-22T23:58:47.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-22T23:58:47.000Z",
+          "durationMinutes": 4,
+          "sourceUrl": "https://status.minimax.cn/incidents/7421530487917",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAG2VMNKM35QGCTJ5GT9W76S",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-22T23:54:47.000Z"
+            },
+            {
+              "id": "01MAG32YWP97BJ52VY7A1VQG24",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-22T23:58:47.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7418603898982",
+          "providerId": "minimax",
+          "upstreamId": "7418603898982",
+          "kind": "incident",
+          "title": "文本模型 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58SMAA318DVA1HBG6Y8"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-22T08:02:07.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-22T08:04:07.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-22T08:04:07.000Z",
+          "durationMinutes": 2,
+          "sourceUrl": "https://status.minimax.cn/incidents/7418603898982",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAECB8DB46516VDVM49KZ5KD",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-22T08:02:07.000Z"
+            },
+            {
+              "id": "01MAECEXKZP3XQ05WWDZSWY8MV",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-22T08:04:07.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7417076027469",
+          "providerId": "minimax",
+          "upstreamId": "7417076027469",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-21T23:44:46.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-21T23:50:45.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-21T23:50:45.000Z",
+          "durationMinutes": 5.983333333333333,
+          "sourceUrl": "https://status.minimax.cn/incidents/7417076027469",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MADFWJJHX5SDDTCAAHJ4ZZSF",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-21T23:44:46.000Z"
+            },
+            {
+              "id": "01MADG7HYF2HEH0NAS7C4S9SFR",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-21T23:50:45.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7412500274765",
+          "providerId": "minimax",
+          "upstreamId": "7412500274765",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-20T22:55:15.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-20T22:56:16.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-20T22:56:16.000Z",
+          "durationMinutes": 1.0166666666666666,
+          "sourceUrl": "https://status.minimax.cn/incidents/7412500274765",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MAATN70ZD5ABHV3SNTNSXPS2",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-20T22:55:15.000Z"
+            },
+            {
+              "id": "01MAATQ1NS166WVS0Y86TC2ZZ6",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-20T22:56:16.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7408376155213",
+          "providerId": "minimax",
+          "upstreamId": "7408376155213",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-20T00:32:46.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-20T00:33:46.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-20T00:33:46.000Z",
+          "durationMinutes": 1,
+          "sourceUrl": "https://status.minimax.cn/incidents/7408376155213",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MA8DV1NVTWTNT9Q3KH9ZVB7Q",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-20T00:32:46.000Z"
+            },
+            {
+              "id": "01MA8DWW36BKHVFYP7H8PFRFQK",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-20T00:33:46.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7397576787164",
+          "providerId": "minimax",
+          "upstreamId": "7397576787164",
+          "kind": "incident",
+          "title": "语音合成 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T6S2FM4J6NV7RCC88"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-17T13:57:21.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-17T14:01:21.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-17T14:01:21.000Z",
+          "durationMinutes": 4,
+          "sourceUrl": "https://status.minimax.cn/incidents/7397576787164",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MA24P42RQ65TSY0EY0MHMX5V",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-17T13:57:21.000Z"
+            },
+            {
+              "id": "01MA24XEDNQ6H6Q789QFKR1JPP",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-17T14:01:21.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7397549236748",
+          "providerId": "minimax",
+          "upstreamId": "7397549236748",
+          "kind": "incident",
+          "title": "语音合成 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T6S2FM4J6NV7RCC88"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-17T13:48:23.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-17T13:54:23.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-17T13:54:23.000Z",
+          "durationMinutes": 6,
+          "sourceUrl": "https://status.minimax.cn/incidents/7397549236748",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01MA245PKF9VZ6NCSS47VJ5HTV",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-17T13:48:23.000Z"
+            },
+            {
+              "id": "01MA24GP95WG574SMJ2SGQ1TDB",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-17T13:54:23.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7383214563852",
+          "providerId": "minimax",
+          "upstreamId": "7383214563852",
+          "kind": "incident",
+          "title": "文本模型 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58SMAA318DVA1HBG6Y8"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-14T08:02:09.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-14T08:03:09.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-14T08:03:09.000Z",
+          "durationMinutes": 1,
+          "sourceUrl": "https://status.minimax.cn/incidents/7383214563852",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01M9SS5JDEYBKNJ3G6NACA0HW5",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-14T08:02:09.000Z"
+            },
+            {
+              "id": "01M9SS7D08K0T2N0A5F9F7Q19A",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-14T08:03:09.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7382474118876",
+          "providerId": "minimax",
+          "upstreamId": "7382474118876",
+          "kind": "incident",
+          "title": "文本模型 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58SMAA318DVA1HBG6Y8"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-14T04:01:07.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-14T04:03:07.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-14T04:03:07.000Z",
+          "durationMinutes": 2,
+          "sourceUrl": "https://status.minimax.cn/incidents/7382474118876",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01M9SBC7HNXZCV3CVZ1CCJRQDR",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-14T04:01:07.000Z"
+            },
+            {
+              "id": "01M9SBFWR22K7NEMW9TJT77QBQ",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-14T04:03:07.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7382458777308",
+          "providerId": "minimax",
+          "upstreamId": "7382458777308",
+          "kind": "incident",
+          "title": "文本模型 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58SMAA318DVA1HBG6Y8"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-14T03:56:07.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-14T03:59:07.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-14T03:59:07.000Z",
+          "durationMinutes": 3,
+          "sourceUrl": "https://status.minimax.cn/incidents/7382458777308",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01M9SB32XR0X1VS7Q3Q9STA8YN",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-14T03:56:07.000Z"
+            },
+            {
+              "id": "01M9SB8JNWEQ1ZPFQN6S9T3X5Z",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-14T03:59:07.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7360760152216",
+          "providerId": "minimax",
+          "upstreamId": "7360760152216",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-09T06:12:46.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-09T06:26:46.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-09T06:26:46.000Z",
+          "durationMinutes": 14,
+          "sourceUrl": "https://status.minimax.cn/incidents/7360760152216",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01M9CPXPG9X6QMRKA3R0VD38CB",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-09T06:12:46.000Z"
+            },
+            {
+              "id": "01M9CQQAXPN4MKYMAGRME7J5SG",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-09T06:26:46.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7360752325674",
+          "providerId": "minimax",
+          "upstreamId": "7360752325674",
+          "kind": "incident",
+          "title": "图片生成 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58TPECB40H48WHBVTTM"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-09T06:10:13.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-09T06:26:13.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-09T06:26:13.000Z",
+          "durationMinutes": 16,
+          "sourceUrl": "https://status.minimax.cn/incidents/7360752325674",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01M9CPS17AWTTY0VV1YY9A9ZZE",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-09T06:10:13.000Z"
+            },
+            {
+              "id": "01M9CQPAJHHG0HXFDGMPTHG9M8",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-09T06:26:13.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7360749007000",
+          "providerId": "minimax",
+          "upstreamId": "7360749007000",
+          "kind": "incident",
+          "title": "文本模型 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58SMAA318DVA1HBG6Y8"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-09T06:09:09.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-09T06:19:08.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-09T06:19:08.000Z",
+          "durationMinutes": 9.983333333333333,
+          "sourceUrl": "https://status.minimax.cn/incidents/7360749007000",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01M9CPQ1XQ8C52ANG449JGPZQK",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-09T06:09:09.000Z"
+            },
+            {
+              "id": "01M9CQ9BMT8C7HJDEYPK2G7NDF",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-09T06:19:08.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7353845171760",
+          "providerId": "minimax",
+          "upstreamId": "7353845171760",
+          "kind": "incident",
+          "title": "视频生成（H3 系列） 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T8V7789S99D80DKRC"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-07T16:41:48.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-07T16:43:48.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-07T16:43:48.000Z",
+          "durationMinutes": 2,
+          "sourceUrl": "https://status.minimax.cn/incidents/7353845171760",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01M98P41Q2RR4G600QC4SD910C",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-07T16:41:48.000Z"
+            },
+            {
+              "id": "01M98P7Q551MWCFE5ZFX4PRE4J",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-07T16:43:48.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        },
+        {
+          "sourceIdentity": "minimax:7348868695600",
+          "providerId": "minimax",
+          "upstreamId": "7348868695600",
+          "kind": "incident",
+          "title": "语音合成 错误率升高",
+          "severity": "partial_outage",
+          "sourceSeverity": "partial_outage",
+          "severityBasis": "component",
+          "state": "resolved",
+          "affectedComponentIds": [
+            "minimax:01M88QV58T6S2FM4J6NV7RCC88"
+          ],
+          "affectedRegions": [],
+          "startedAt": "2026-12-06T13:41:51.000Z",
+          "startTimeBasis": "source_started_at",
+          "resolvedAt": "2026-12-06T13:45:51.000Z",
+          "resolvedTimeBasis": "source",
+          "lastObservedAt": "2027-01-02T12:51:15.425Z",
+          "updatedAt": "2026-12-06T13:45:51.000Z",
+          "durationMinutes": 4,
+          "sourceUrl": "https://status.minimax.cn/incidents/7348868695600",
+          "postmortemUrl": null,
+          "updates": [
+            {
+              "id": "01M95SDTZ368MEJ8J0T20W7C0R",
+              "phase": "investigating",
+              "body": "我们正在调查此问题。",
+              "timestamp": "2026-12-06T13:41:51.000Z"
+            },
+            {
+              "id": "01M95SN56Y3MB6GBPQPP8TPF92",
+              "phase": "resolved",
+              "body": "该问题已解决。",
+              "timestamp": "2026-12-06T13:45:51.000Z"
+            }
+          ],
+          "origin": "official",
+          "isSynthetic": false
+        }
+      ],
+      "sourceUpdatedAt": "2027-01-02T12:51:18.507Z",
+      "coverage": {
+        "basis": "official_public",
+        "regions": [],
+        "componentScope": "full",
+        "currentState": "complete",
+        "history": "native",
+        "observedSince": "2026-11-27T07:36:18.852Z",
+        "nativeHistoryEarliestAt": "2026-12-06T13:41:51.000Z",
+        "limitation": "Native history covers only the supplied calendar/list window; feeds do not establish incident start times"
+      },
+      "evidence": {
+        "requiredChecks": [
+          {
+            "name": "ssr_components",
+            "passed": true,
+            "checkedAt": "2027-01-02T12:51:15.425Z"
+          },
+          {
+            "name": "ssr_active_changes",
+            "passed": true,
+            "checkedAt": "2027-01-02T12:51:15.425Z"
+          }
+        ],
+        "historyCompleteThrough": null,
+        "historyError": null,
+        "currentIncidentIds": [],
+        "warnings": []
+      }
+    },
+    "collection": {
+      "outcome": "success",
+      "freshness": "fresh",
+      "reason": null,
+      "message": null,
+      "lastCheckedAt": "2027-01-02T12:51:17.996Z",
+      "lastSuccessAt": "2027-01-02T12:51:17.996Z",
+      "sourceUpdatedAt": "2027-01-02T12:51:18.507Z",
+      "durationMs": 2571.229786,
+      "consecutiveFailures": 0
+    }
+  }
+}
